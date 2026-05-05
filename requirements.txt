@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+motor
+redis
+requests
+apscheduler
+pika
+pydantic>=2.9.2
+pydantic-settings
+python-dotenv
+celery
+PyJWT
+passlib[bcrypt]
+prometheus-fastapi-instrumentator
+python-multipart
